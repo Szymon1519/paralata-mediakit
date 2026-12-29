@@ -14,10 +14,10 @@
     --paralata-btn-text: #000000;
     --paralata-btn-hover: rgba(0, 0, 0, 0.37);
 
-    /* 90-Day Chart Colors (matching @para_lata report) */
-    --chart-reels: #DC2E6E;
-    --chart-posts: #3D5AF1;
-    --chart-track: #F1F2F4;
+    /* 90-Day Chart Colors (Monochrome B&W Editorial Palette) */
+    --chart-reels: #1A1A1A;
+    --chart-posts: #9A9A9A;
+    --chart-track: #EFEFEF;
 }
 
 *, *::before, *::after {
@@ -330,7 +330,7 @@ body {
 .report-heading {
     font-family: 'Playfair Display', serif;
     font-size: 1.45rem;
-    font-weight: 700;
+    font-weight: 400;
     margin: 0 0 0.35rem;
 }
 
@@ -355,9 +355,9 @@ body {
 }
 
 .legend-swatch {
-    width: 12px;
-    height: 12px;
-    border-radius: 3px;
+    width: 11px;
+    height: 11px;
+    border-radius: 0;
     display: inline-block;
 }
 
@@ -367,40 +367,44 @@ body {
 .charts-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2.75rem;
-    margin-bottom: 2rem;
+    gap: 3rem;
+    margin-bottom: 2.25rem;
 }
 
 .chart-group-title {
     font-family: 'Playfair Display', serif;
     font-size: 1.12rem;
-    font-weight: 700;
-    margin: 0 0 1rem;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    margin: 0 0 1.1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .bar-rows {
     display: flex;
     flex-direction: column;
-    gap: 0.7rem;
+    gap: 0.85rem;
 }
 
 .bar-row {
     display: grid;
     grid-template-columns: 96px 1fr 28px;
     align-items: center;
-    gap: 0.9rem;
+    gap: 1rem;
 }
 
 .bar-label {
-    font-size: 0.88rem;
-    color: var(--text-color);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    letter-spacing: 0.02em;
 }
 
 .bar-track {
     width: 100%;
-    height: 24px;
+    height: 14px;
     background-color: var(--chart-track);
-    border-radius: 6px;
+    border-radius: 0;
     overflow: hidden;
     display: flex;
 }
@@ -408,7 +412,7 @@ body {
 .bar-fill-group {
     display: flex;
     height: 100%;
-    border-radius: 6px;
+    border-radius: 0;
     overflow: hidden;
 }
 
@@ -417,12 +421,17 @@ body {
     display: block;
 }
 
+.bar-seg + .bar-seg {
+    border-left: 1.5px solid #FFFFFF;
+}
+
 .bar-seg.reels { background-color: var(--chart-reels); }
 .bar-seg.posts { background-color: var(--chart-posts); }
 
 .bar-count {
-    font-size: 0.9rem;
-    font-weight: 600;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.98rem;
+    font-weight: 400;
     text-align: right;
     color: var(--text-color);
 }
@@ -436,19 +445,19 @@ body {
 
 .format-box {
     border: 1px solid var(--border-color);
-    border-radius: 8px;
+    border-radius: 0;
     padding: 1.4rem 1.6rem;
-    background-color: #FCFCFC;
+    background-color: #FAFAFA;
 }
 
 .format-box-title {
     font-family: 'Playfair Display', serif;
-    font-size: 1.2rem;
-    font-weight: 700;
+    font-size: 1.18rem;
+    font-weight: 400;
     margin: 0 0 0.75rem;
     display: flex;
     align-items: center;
-    gap: 0.55rem;
+    gap: 0.6rem;
 }
 
 .format-stats-list {
@@ -827,23 +836,27 @@ body {
     }
 }
 
-/* Matches paralata.com mobile header layout swap: Sklep left, paralata right */
+/* Mobile Header: paralata centered, Sklep button RHS aligned */
 @media (max-width: 767px) {
     .paralata-topbar {
-        height: 66px;
+        height: 64px;
     }
     .paralata-topbar-inner {
-        padding: 0 24px;
-        display: flex;
-        flex-direction: row-reverse;
-        justify-content: space-between;
+        padding: 0 16px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
         align-items: center;
     }
-    .paralata-topbar-spacer {
-        display: none;
-    }
     .paralata-logo {
-        font-size: 24px;
+        font-size: 21px;
+        justify-self: center;
+    }
+    .paralata-shop-btn {
+        width: 64px;
+        height: 36px;
+    }
+    .paralata-shop-btn__label {
+        font-size: 15px;
     }
 }
 
