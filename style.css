@@ -6,14 +6,13 @@
     --text-muted: #666666;
     --border-color: #EAEAEA;
 
-    /* Paralata Blog Top Bar Theme Tokens (easy to tweak in one place) */
+    /* Paralata Live Wix Header Tokens (verified from paralata.com) */
     --paralata-bar-bg: #FFFFFF;
-    --paralata-bar-border: #E6E3DD;
-    --paralata-bar-text: #1F1F1F;
-    --paralata-bar-muted: #5C5C5C;
-    --paralata-bar-accent: #1F3A5F;
-    --paralata-pill-bg: #1F1F1F;
-    --paralata-pill-text: #FFFFFF;
+    --paralata-bar-border: rgba(0, 0, 0, 0.2);
+    --paralata-bar-ink: #282936;
+    --paralata-btn-border: #000000;
+    --paralata-btn-text: #000000;
+    --paralata-btn-hover: rgba(0, 0, 0, 0.37);
 
     /* 90-Day Chart Colors (matching @para_lata report) */
     --chart-reels: #DC2E6E;
@@ -38,215 +37,111 @@ body {
 }
 
 /* =========================================
-   PARALATA BLOG STYLE TOP BAR (ONLY HEADER REDESIGNED)
+   PARALATA.COM EXACT TOP BAR (#SITE_HEADER REPLICA)
 ========================================= */
 .paralata-topbar {
     position: sticky;
     top: 0;
+    left: 0;
     width: 100%;
+    height: 74px;
     background-color: var(--paralata-bar-bg);
     border-bottom: 1px solid var(--paralata-bar-border);
+    box-shadow: none;
     z-index: 1000;
 }
 
 .paralata-topbar-inner {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    align-items: center;
-    gap: 2.5rem;
-    max-width: 1440px;
+    max-width: 980px;
+    height: 100%;
     margin: 0 auto;
-    padding: 0.95rem 2.5rem;
-}
-
-.paralata-brand {
-    display: inline-flex;
-    flex-direction: column;
-    text-decoration: none;
-    color: var(--paralata-bar-text);
-    line-height: 1.05;
-}
-
-.paralata-brand-name {
-    font-family: 'Montserrat', 'Inter', sans-serif;
-    font-size: 1.35rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-}
-
-.paralata-brand-sub {
-    font-family: 'Inter', sans-serif;
-    font-size: 0.65rem;
-    font-weight: 400;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--paralata-bar-muted);
-    margin-top: 0.2rem;
-}
-
-.paralata-nav {
-    display: flex;
-    justify-content: center;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    gap: 2rem;
 }
 
-.paralata-nav a {
-    position: relative;
+.paralata-topbar-spacer {
+    min-width: 1px;
+}
+
+.paralata-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.35;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--paralata-bar-ink);
     text-decoration: none;
-    font-family: 'Montserrat', 'Inter', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--paralata-bar-muted);
-    padding: 0.35rem 0;
-    transition: color 0.25s ease;
-}
-
-.paralata-nav a::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    height: 1.5px;
-    background-color: var(--paralata-bar-text);
-    transform: scaleX(0);
-    transform-origin: center;
-    transition: transform 0.25s ease;
-}
-
-.paralata-nav a:hover,
-.paralata-nav a.is-active {
-    color: var(--paralata-bar-text);
-}
-
-.paralata-nav a:hover::after,
-.paralata-nav a.is-active::after {
-    transform: scaleX(1);
+    text-align: center;
+    justify-self: center;
 }
 
 .paralata-actions {
     display: flex;
+    justify-content: flex-end;
     align-items: center;
-    gap: 1rem;
 }
 
-.paralata-social-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    text-decoration: none;
-    font-size: 0.82rem;
-    font-weight: 500;
-    color: var(--paralata-bar-text);
-    padding: 0.35rem 0.5rem;
-    transition: opacity 0.2s ease;
-}
-
-.paralata-social-link:hover {
-    opacity: 0.7;
-}
-
-.paralata-social-link svg {
-    width: 17px;
-    height: 17px;
-    flex-shrink: 0;
-}
-
-.paralata-cta-btn {
+.paralata-shop-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    width: 68px;
+    height: 40px;
+    background-color: #FFFFFF;
+    border: 1px solid var(--paralata-btn-border);
+    border-radius: 0;
     text-decoration: none;
-    font-family: 'Montserrat', 'Inter', sans-serif;
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    background-color: var(--paralata-pill-bg);
-    color: var(--paralata-pill-text);
-    padding: 0.6rem 1.15rem;
-    border-radius: 999px;
-    transition: opacity 0.25s ease, transform 0.2s ease;
-}
-
-.paralata-cta-btn:hover {
-    opacity: 0.86;
-}
-
-/* Mobile Menu Button */
-#mobile-menu-btn {
-    display: none;
-    background: none;
-    border: none;
     cursor: pointer;
-    padding: 0.5rem;
-    z-index: 1001;
+    transition: all 0.2s ease;
 }
 
-.hamburger {
-    display: block;
-    width: 24px;
-    height: 2px;
-    background-color: var(--paralata-bar-text);
-    position: relative;
-    transition: background-color 0.3s ease;
+.paralata-shop-btn__label {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0;
+    color: var(--paralata-btn-text);
+    white-space: nowrap;
+    transition: color 0.2s ease, font-size 0.2s ease;
 }
 
-.hamburger::before,
-.hamburger::after {
-    content: '';
-    position: absolute;
-    width: 24px;
-    height: 2px;
-    background-color: var(--paralata-bar-text);
-    left: 0;
-    transition: transform 0.3s ease;
+.paralata-shop-btn:hover .paralata-shop-btn__label {
+    color: var(--paralata-btn-hover);
+    font-size: 13px;
 }
 
-.hamburger::before { top: -6px; }
-.hamburger::after { top: 6px; }
-
-#mobile-menu-btn.active .hamburger { background-color: transparent; }
-#mobile-menu-btn.active .hamburger::before { transform: translateY(6px) rotate(45deg); }
-#mobile-menu-btn.active .hamburger::after { transform: translateY(-6px) rotate(-45deg); }
-
-.mobile-nav {
-    display: none;
-    flex-direction: column;
-    background-color: var(--paralata-bar-bg);
-    padding: 1.75rem 2rem 2rem;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    border-bottom: 1px solid var(--paralata-bar-border);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
-}
-
-.mobile-nav.open {
+/* Editorial Sub-links inside Hero */
+.hero-nav-links {
     display: flex;
-    gap: 1.25rem;
-    animation: slideDown 0.25s ease forwards;
+    flex-wrap: wrap;
+    gap: 1.35rem;
+    margin-top: 1.65rem;
 }
 
-@keyframes slideDown {
-    from { opacity: 0; transform: translateY(-8px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-.mobile-nav a {
-    text-decoration: none;
-    font-family: 'Montserrat', 'Inter', sans-serif;
-    font-size: 0.95rem;
+.hero-nav-links a {
+    font-size: 0.82rem;
     font-weight: 500;
-    letter-spacing: 0.1em;
-    color: var(--paralata-bar-text);
+    letter-spacing: 0.08em;
     text-transform: uppercase;
-    text-align: center;
+    text-decoration: none;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--text-color);
+    padding-bottom: 0.2rem;
+    transition: opacity 0.2s ease;
+}
+
+.hero-nav-links a.muted-link {
+    color: var(--text-muted);
+    border-bottom-color: #CCCCCC;
+}
+
+.hero-nav-links a:hover {
+    opacity: 0.65;
 }
 
 /* =========================================
@@ -797,14 +692,14 @@ body {
 }
 
 .lightbox-logo {
-    font-family: 'Montserrat', 'Inter', sans-serif;
-    font-size: 1.35rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
     margin: 0;
-    line-height: 1;
-    color: #1A1A1A;
+    line-height: 1.35;
+    color: var(--paralata-bar-ink);
 }
 
 .lightbox-close-btn {
@@ -895,17 +790,6 @@ body {
 }
 
 @media (max-width: 1024px) {
-    .paralata-topbar-inner {
-        grid-template-columns: 1fr auto;
-        padding: 0.9rem 1.75rem;
-    }
-    .paralata-nav,
-    .paralata-actions {
-        display: none;
-    }
-    #mobile-menu-btn {
-        display: block;
-    }
     .charts-grid,
     .format-summary-grid {
         grid-template-columns: 1fr;
@@ -924,6 +808,9 @@ body {
     .hero-lead {
         margin: 0 auto;
     }
+    .hero-nav-links {
+        justify-content: center;
+    }
     .about-hero {
         grid-template-columns: 1fr;
         gap: 2.25rem;
@@ -940,10 +827,27 @@ body {
     }
 }
 
-@media (max-width: 600px) {
-    .paralata-topbar-inner {
-        padding: 0.85rem 1.25rem;
+/* Matches paralata.com mobile header layout swap: Sklep left, paralata right */
+@media (max-width: 767px) {
+    .paralata-topbar {
+        height: 66px;
     }
+    .paralata-topbar-inner {
+        padding: 0 24px;
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .paralata-topbar-spacer {
+        display: none;
+    }
+    .paralata-logo {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 600px) {
     .about-section {
         padding: 3rem 1.5rem;
     }
