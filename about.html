@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <title>Para Lata | O nas — Klaudia i Szymon</title>
+    <meta name="description" content="Poznaj Klaudię i Szymona (@para_lata) — twórców treści lifestyle, kulturalnych i UGC mieszkających w Londynie.">
+    <link rel="stylesheet" href="style.css?v=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- PARALATA BLOG STYLE TOP BAR -->
+    <header class="paralata-topbar">
+        <div class="paralata-topbar-inner">
+            <a href="https://www.paralata.com" class="paralata-brand" aria-label="Para Lata — powrót na bloga">
+                <span class="paralata-brand-name">PARA LATA</span>
+                <span class="paralata-brand-sub">Londyn • Lifestyle • Podróże</span>
+            </a>
+
+            <nav class="paralata-nav" aria-label="Nawigacja główna">
+                <a href="https://www.paralata.com">Blog</a>
+                <a href="index.html">Media Kit</a>
+                <a href="index.html#wyniki">Wyniki</a>
+                <a href="index.html#wspolpraca">Współpraca &amp; UGC</a>
+                <a href="index.html#portfolio">Portfolio</a>
+                <a href="about.html" class="is-active">O nas</a>
+            </nav>
+
+            <div class="paralata-actions">
+                <a href="https://instagram.com/para_lata" target="_blank" rel="noopener" class="paralata-social-link" aria-label="Instagram @para_lata">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>@para_lata</span>
+                </a>
+                <a href="mailto:kontakt@paralata.com" class="paralata-cta-btn">Kontakt</a>
+            </div>
+
+            <button id="mobile-menu-btn" aria-label="Otwórz menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav" aria-hidden="true" aria-label="Nawigacja mobilna">
+            <a href="https://www.paralata.com">Blog Paralata.com</a>
+            <a href="index.html">Media Kit</a>
+            <a href="index.html#wyniki">Wyniki (90 dni)</a>
+            <a href="index.html#wspolpraca">Współpraca &amp; UGC</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="about.html">O nas</a>
+            <a href="https://instagram.com/para_lata" target="_blank" rel="noopener">Instagram @para_lata</a>
+            <a href="mailto:kontakt@paralata.com">kontakt@paralata.com</a>
+        </nav>
+    </header>
+
+    <main class="about-section">
+        <section class="about-hero">
+            <div class="about-hero-left">
+                <p class="hero-eyebrow">@para_lata • Londyn, Wielka Brytania</p>
+                <h1 class="hero-title">Cześć! Tu Klaudia i Szymon</h1>
+                <p class="hero-intro">Tworzymy duet kreatywny stojący za blogiem <strong>paralata.com</strong> oraz profilem <strong>@para_lata</strong>. Na co dzień mieszkamy w Londynie i pracujemy w branży lotniczej — łącząc miejski, londyński lifestyle z pasją do kultury, gastronomii i podróży.</p>
+                <p class="hero-intro">Pokazujemy miejsca, wydarzenia kulturalne, kawiarnie, restauracje i codzienne doświadczenia w sposób autentyczny i dopracowany wizualnie. Nasza społeczność ceni konkret i estetykę — dlatego nasze rolki oraz posty notują wysoki współczynnik zaangażowania (średnio ok. 3,5% Views) i tysiące zapisów na później.</p>
+                <p class="hero-intro">Współpracujemy z markami lifestyle’owymi, instytucjami kultury, hotelami i lokalnymi konceptami w Londynie oraz międzynarodowo — zarówno w ramach publikacji na naszych kanałach, jak i tworząc dedykowane wideo oraz fotografię <strong>UGC</strong> na kanały własne marek.</p>
+
+                <div class="about-cta-row">
+                    <a href="mailto:kontakt@paralata.com" class="editorial-btn">Napisz do nas: kontakt@paralata.com</a>
+                    <a href="index.html#wyniki" class="editorial-btn secondary">Zobacz statystyki 90 dni</a>
+                </div>
+            </div>
+            <div class="about-hero-right">
+                <img src="images/about-us.jpg" alt="Klaudia i Szymon w Londynie na tle Big Bena" class="about-image">
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; PARA LATA 2026 • LONDYN &amp; ŚWIAT</p>
+            <div class="footer-links">
+                <a href="https://www.paralata.com">paralata.com</a>
+                <a href="mailto:kontakt@paralata.com">kontakt@paralata.com</a>
+                <a href="https://instagram.com/para_lata" target="_blank" rel="noopener">Instagram @para_lata</a>
+                <a href="index.html">Media Kit</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const nav = document.getElementById('mobile-nav');
+
+        btn.addEventListener('click', () => {
+            btn.classList.toggle('active');
+            const isExpanded = btn.classList.contains('active');
+            btn.setAttribute('aria-expanded', isExpanded);
+            nav.setAttribute('aria-hidden', !isExpanded);
+            nav.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
