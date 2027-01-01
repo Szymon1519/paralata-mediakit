@@ -8,7 +8,7 @@
     <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/80ba55_cb81e2b19a7541819dd59e6884dfce41%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/80ba55_cb81e2b19a7541819dd59e6884dfce41%7Emv2.png" type="image/png">
     <title>Media Kit | Para Lata</title>
     <meta name="description" content="Media Kit @para_lata (Klaudia i Szymon) — Lifestyle, Londyn, kultura, podróże &amp; UGC.">
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="stylesheet" href="style.css?v=6">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -29,11 +29,14 @@
     </header>
 
     <main class="gallery-section">
-        <!-- HERO SECTION (DESCRIPTION + COUPLE PHOTO) -->
+        <!-- HERO SECTION (SMALLER UNCROPPED LHS COUPLE PHOTO + SINGLE-LINE TITLE) -->
         <section class="hero">
+            <div class="hero-portrait-wrap">
+                <img src="images/about-us.jpg" alt="Klaudia i Szymon w Londynie na tle Big Bena" class="hero-portrait" width="682" height="1024">
+            </div>
             <div class="hero-left">
                 <p class="hero-eyebrow">Media Kit • @para_lata</p>
-                <h1 class="hero-title">Lifestyle, Londyn &amp;<br>UGC</h1>
+                <h1 class="hero-title">Lifestyle, Londyn &amp; UGC</h1>
                 <p class="hero-subtitle">Kultura • Miejskie Doświadczenia • Wideo &amp; Fotografia</p>
                 <p class="hero-lead">Cześć! Tu Klaudia i Szymon. Mieszkamy w Londynie i tworzymy autentyczne wideo oraz fotografię editorialową dla marek lifestyle’owych, instytucji kultury, kawiarni, restauracji i projektów miejskich — zarówno na kanały własne marek (UGC), jak i dla naszej społeczności w Polsce i Wielkiej Brytanii.</p>
                 <nav class="hero-nav-links" aria-label="Sekcje Media Kitu">
@@ -43,9 +46,6 @@
                     <a href="about.html">O nas</a>
                     <a href="mailto:kontakt@paralata.com">kontakt@paralata.com</a>
                 </nav>
-            </div>
-            <div class="hero-portrait-wrap">
-                <img src="images/about-us.jpg" alt="Klaudia i Szymon w Londynie na tle Big Bena" class="hero-portrait">
             </div>
         </section>
 
@@ -88,7 +88,41 @@
                 </div>
 
                 <div class="stats-accordion-grid">
-                    <!-- 1. Total Views + Medium & Feed Drill-Down -->
+                    <!-- 1. Followers (@para_lata from Stayditorial) -->
+                    <details class="stat-dropdown">
+                        <summary class="stat-summary">
+                            <div class="stat-summary-main">
+                                <p class="stat-headline-value" id="followers-headline-val">14 300+</p>
+                                <p class="stat-headline-label">Obserwujący @para_lata</p>
+                            </div>
+                            <span class="stat-toggle-pill">
+                                Szczegóły
+                                <svg class="stat-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </span>
+                        </summary>
+                        <div class="stat-drilldown">
+                            <h4 class="chart-group-title">Społeczność @para_lata</h4>
+                            <p class="chart-group-sub">Organiczny wzrost społeczności na Instagramie (Q4 2026)</p>
+                            <div class="ig-metric-list">
+                                <div class="ig-metric-item">
+                                    <div class="ig-metric-head">
+                                        <span class="ig-metric-name">Obserwujący @para_lata</span>
+                                        <span class="ig-metric-val" id="followers-detail-val">14 300+</span>
+                                    </div>
+                                    <div class="ig-bar-track"><span class="ig-bar-fill" style="width: 100%;"></span></div>
+                                </div>
+                                <div class="ig-metric-item">
+                                    <div class="ig-metric-head">
+                                        <span class="ig-metric-name">Nowi obserwujący w Q4 2026</span>
+                                        <span class="ig-metric-val">+1 150<small>(+39,8%)</small></span>
+                                    </div>
+                                    <div class="ig-bar-track"><span class="ig-bar-fill muted" style="width: 39.8%;"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 2. Total Views + Medium & Feed Drill-Down -->
                     <details class="stat-dropdown">
                         <summary class="stat-summary">
                             <div class="stat-summary-main">
@@ -194,7 +228,54 @@
                         </div>
                     </details>
 
-                    <!-- 2. Gender Drill-Down -->
+                    <!-- 3. Engagement Rate (from Stayditorial, skipping the 12% figure) -->
+                    <details class="stat-dropdown">
+                        <summary class="stat-summary">
+                            <div class="stat-summary-main">
+                                <p class="stat-headline-value">3–6,6%</p>
+                                <p class="stat-headline-label">Engagement Rate</p>
+                            </div>
+                            <span class="stat-toggle-pill">
+                                Szczegóły
+                                <svg class="stat-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </span>
+                        </summary>
+                        <div class="stat-drilldown">
+                            <h4 class="chart-group-title">Wskaźnik Engagement Rate</h4>
+                            <p class="chart-group-sub">Niezależne audyty profilu @para_lata</p>
+                            <div class="ig-metric-list">
+                                <div class="ig-metric-item">
+                                    <div class="ig-metric-head">
+                                        <span class="ig-metric-name">Collabstr</span>
+                                        <span class="ig-metric-val">6,6%</span>
+                                    </div>
+                                    <div class="ig-bar-track"><span class="ig-bar-fill" style="width: 66%;"></span></div>
+                                </div>
+                                <div class="ig-metric-item">
+                                    <div class="ig-metric-head">
+                                        <span class="ig-metric-name">HypeAuditor</span>
+                                        <span class="ig-metric-val">3,3%</span>
+                                    </div>
+                                    <div class="ig-bar-track"><span class="ig-bar-fill" style="width: 33%;"></span></div>
+                                </div>
+                                <div class="ig-metric-item">
+                                    <div class="ig-metric-head">
+                                        <span class="ig-metric-name">Modash</span>
+                                        <span class="ig-metric-val">3,04%</span>
+                                    </div>
+                                    <div class="ig-bar-track"><span class="ig-bar-fill" style="width: 30.4%;"></span></div>
+                                </div>
+                            </div>
+                            <p class="drilldown-sources">
+                                Źródła:
+                                <a href="https://www.modash.io/engagement-rate-calculator" target="_blank" rel="noopener">Modash (3,04%)</a> &middot;
+                                <a href="https://hypeauditor.com/free-tools/instagram-engagement-calculator/?username=para_lata" target="_blank" rel="noopener">HypeAuditor (3,3%)</a> &middot;
+                                <a href="https://collabstr.com/instagram-engagement-rate/para_lata" target="_blank" rel="noopener">Collabstr (6,6%)</a>
+                            </p>
+                        </div>
+                    </details>
+
+                    <!-- 4. Gender Drill-Down -->
                     <details class="stat-dropdown">
                         <summary class="stat-summary">
                             <div class="stat-summary-main">
@@ -228,12 +309,12 @@
                         </div>
                     </details>
 
-                    <!-- 3. Age Range Drill-Down -->
+                    <!-- 5. Age Range Drill-Down (Showing % of odbiorcy wiek) -->
                     <details class="stat-dropdown">
                         <summary class="stat-summary">
                             <div class="stat-summary-main">
-                                <p class="stat-headline-value">25–44</p>
-                                <p class="stat-headline-label">Główny wiek odbiorców</p>
+                                <p class="stat-headline-value">75,1%</p>
+                                <p class="stat-headline-label">Wiek odbiorców: 25–44 lata</p>
                             </div>
                             <span class="stat-toggle-pill">
                                 Szczegóły
@@ -297,7 +378,7 @@
                         </div>
                     </details>
 
-                    <!-- 4. Locations Drill-Down -->
+                    <!-- 6. Locations Drill-Down -->
                     <details class="stat-dropdown">
                         <summary class="stat-summary">
                             <div class="stat-summary-main">
@@ -464,6 +545,45 @@
     </div>
 
     <script>
+        // Animate B&W chart bars smoothly each time a dropdown opens
+        document.querySelectorAll('details.stat-dropdown').forEach((detailsEl) => {
+            const bars = detailsEl.querySelectorAll('.ig-bar-fill, .bar-fill-group');
+            bars.forEach((bar, idx) => {
+                bar.style.setProperty('--bar-delay', `${55 + idx * 50}ms`);
+            });
+
+            detailsEl.addEventListener('toggle', () => {
+                if (detailsEl.open) {
+                    detailsEl.classList.remove('is-animating');
+                    void detailsEl.offsetWidth;
+                    detailsEl.classList.add('is-animating');
+                } else {
+                    detailsEl.classList.remove('is-animating');
+                }
+            });
+        });
+
+        // Live sync of @para_lata follower count from Stayditorial Google Sheet
+        (async function syncFollowersFromSheet() {
+            try {
+                const res = await fetch('https://docs.google.com/spreadsheets/d/13WYIEZocMHNnjqXjK91AbGqB-q-dWvDdWHdYeuCtoJ8/export?format=csv', { cache: 'no-store' });
+                if (!res.ok) return;
+                const csv = await res.text();
+                const match = csv.match(/^(?:paralata_followers|followers_total),[^,]*,([0-9]+)/m);
+                if (match) {
+                    const num = parseInt(match[1], 10);
+                    if (!isNaN(num) && num >= 1000) {
+                        const floored = Math.floor(num / 100) * 100;
+                        const formatted = floored.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + '+';
+                        const hEl = document.getElementById('followers-headline-val');
+                        const dEl = document.getElementById('followers-detail-val');
+                        if (hEl) hEl.textContent = formatted;
+                        if (dEl) dEl.textContent = formatted;
+                    }
+                }
+            } catch (_) {}
+        })();
+
         // Intersection Observer for scroll animations
         const images = document.querySelectorAll('.gallery img');
 
